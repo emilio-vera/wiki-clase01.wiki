@@ -7,7 +7,6 @@ Los puntos claves de la iniciativa MDD fueron identificados de la siguiente form
 
 ![image](https://user-images.githubusercontent.com/112999994/193423614-25ee685a-6afe-4c6e-8f93-2f67f3cf33d4.png)
 
-
 ## El ciclo de vida basado en modelos
 El proceso de desarrollo de software, como se utiliza hoy en día, es conducido por el diseño de bajo nivel y por código, el proceso es el siguiente:
 * La conceptualización y la determinación de los requisitos del usuario
